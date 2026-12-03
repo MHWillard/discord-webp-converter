@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://media.discordapp.net/\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https://media\\.discordapp\\.net/(attachments/[^?#]+\\?[^#]*?)&format=[^#]*$",
+      "isUrlFilterCaseSensitive": false,
+      "resourceTypes": [
+        "main_frame",
+        "image",
+        "media",
+        "object",
+        "xmlhttprequest",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://media.discordapp.net/\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https://media\\.discordapp\\.net/(attachments/[^?#]+)\\?format=[^#]*$",
+      "isUrlFilterCaseSensitive": false,
+      "resourceTypes": [
+        "main_frame",
+        "image",
+        "media",
+        "object",
+        "xmlhttprequest",
+        "other"
+      ]
+    }
+  }
+]

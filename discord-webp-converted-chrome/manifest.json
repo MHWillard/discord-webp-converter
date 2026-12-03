@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Discord Original Media Link Converter",
+  "version": "1.0.0",
+  "description": "Loads Discord media at its original resolution and format instead of resized preview parameters.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://media.discordapp.net/attachments/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "discord-original-media",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

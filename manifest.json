@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "name": "Discord Original Media Link Converter",
+  "version": "1.0.0",
+  "description": "Loads Discord media at its original resolution and format instead of resized WebP previews.",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "discord-original-media@local-extension",
+      "strict_min_version": "109.0"
+    }
+  },
+
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "*://media.discordapp.net/*"
+  ],
+
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  }
+}
